@@ -1,0 +1,10 @@
+{
+    "rows_after_cleaning": 51047,
+    "columns_in_original_training_file": 58,
+    "feature_count_used_for_model": 56,
+    "churn_yes": 14711,
+    "churn_no": 36336,
+    "churn_rate_percent": 28.82,
+    "total_missing_cells_before_pipeline_imputation": 3515,
+    "duplicate_rows_after_cleaning": 0
+}
