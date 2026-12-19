@@ -133,7 +133,7 @@ Trained model and required schema artifacts are included in the repository.
 All required Python dependencies are specified in requirements.txt.
 Live Application
 
-Live Demo: [Add Your Streamlit App URL Here]
+Live Demo: [https://synent-task9-telecomchurn-kavivala-kds9jzgzceqtikgkvsjzvy.streamlit.app/]
 
 The deployed application allows users to enter customer details and receive churn predictions through an interactive web interface.
 
