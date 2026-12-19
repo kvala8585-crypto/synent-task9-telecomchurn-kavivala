@@ -121,7 +121,6 @@ After training, check:
 The current run produced these validation results on the stratified 20% test split: Accuracy 0.5784, Precision 0.3555, Recall 0.5697, F1-score 0.4378, and ROC-AUC 0.6099. These are baseline results, not a guarantee of strong production performance. Do not claim higher performance; further feature engineering and model comparison may improve results.
 
 ## 9. Deployment
-9. Deployment
 
 The Telecom Churn Predictor application is deployed using Streamlit Community Cloud for public access.
 
